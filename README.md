@@ -19,9 +19,10 @@ I am continuously developing my analytical and technical skills through learning
 
 ## Portfolio Project
 
-### Sales Analysis Dashboard
+### Electronics Sales And Dispatch Dashboard
 
 A dashboard project focused on exploring sales data and presenting business performance through visualizations. It demonstrates how data can be organized to reveal trends and communicate useful information.
+[View the project: Electronics Sales and Dispatch Analysis](https://github.com/chiamakaesther979-cloud/electronics-sales-dispatch-analysis)
 
 ## My Approach to Data
 
